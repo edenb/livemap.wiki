@@ -1,5 +1,9 @@
 # Welcome to the livemap wiki!
-
+## Definitions
+### Device
+Electronic equipment that is capable of making a connection with the livemap server. A device might have a GPS capability but does not necessarily have to. Examples of devices are mobile phones and tablets.
+### Tag
+Equipment or label that needs a device to connect with the livemap server. Normally a small active or passive identification tag with limited detection range. Examples of tags are iBeacons and QR codes.
 ## Use cases
 ### GPS tracker
 A GPS/GSM tracker updates its location on the livemap server. The most recent location shows up on the map.
