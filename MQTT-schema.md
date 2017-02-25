@@ -102,5 +102,5 @@
             }
         }
     },
-    "required": ["id", "apikey", "timestamp"]
+    "required": ["id", "apikey", "timestamp", "lat", "lon"]
 }
