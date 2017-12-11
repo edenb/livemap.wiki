@@ -1,2 +1,2 @@
 ## Entity Relationship Diagram
-![](images/Live Map ERD.png)
+![](wiki/images/Live Map ERD.png)
